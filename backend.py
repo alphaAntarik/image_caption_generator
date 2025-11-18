@@ -101,6 +101,7 @@ class CaptionModel:
         if feat.ndim == 3 and feat.shape[1] == 64: 
             feat = feat.reshape(1, 8, 8, feat.shape[-1])
 
+
         seq = np.zeros((1, self.MAX_LEN - 1), dtype="int32")
         seq[0, 0] = start_id
         generated = [start_id]
