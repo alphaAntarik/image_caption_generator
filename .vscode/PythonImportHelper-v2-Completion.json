@@ -1,0 +1,495 @@
+[
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestionConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainerConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "TrainingPipelineConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestionConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainerConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "TrainingPipelineConfig",
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "ImageCaptionGeneratorException",
+        "importPath": "image_caption_generator_system.exception.exception",
+        "description": "image_caption_generator_system.exception.exception",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "ImageCaptionGeneratorException",
+        "importPath": "image_caption_generator_system.exception.exception",
+        "description": "image_caption_generator_system.exception.exception",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "ImageCaptionGeneratorException",
+        "importPath": "image_caption_generator_system.exception.exception",
+        "description": "image_caption_generator_system.exception.exception",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "ImageCaptionGeneratorException",
+        "importPath": "image_caption_generator_system.exception.exception",
+        "description": "image_caption_generator_system.exception.exception",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationArtifact",
+        "importPath": "image_caption_generator_system.entity.artifacts",
+        "description": "image_caption_generator_system.entity.artifacts",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestionArtifact",
+        "importPath": "image_caption_generator_system.entity.artifacts",
+        "description": "image_caption_generator_system.entity.artifacts",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationArtifact",
+        "importPath": "image_caption_generator_system.entity.artifacts",
+        "description": "image_caption_generator_system.entity.artifacts",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.entity.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "Tokenizer",
+        "importPath": "tensorflow.keras.preprocessing.text",
+        "description": "tensorflow.keras.preprocessing.text",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.text",
+        "documentation": {}
+    },
+    {
+        "label": "tokenizer_from_json",
+        "importPath": "tensorflow.keras.preprocessing.text",
+        "description": "tensorflow.keras.preprocessing.text",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.text",
+        "documentation": {}
+    },
+    {
+        "label": "pad_sequences",
+        "importPath": "tensorflow.keras.preprocessing.sequence",
+        "description": "tensorflow.keras.preprocessing.sequence",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "pad_sequences",
+        "importPath": "tensorflow.keras.preprocessing.sequence",
+        "description": "tensorflow.keras.preprocessing.sequence",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "InceptionV3",
+        "importPath": "tensorflow.keras.applications.inception_v3",
+        "description": "tensorflow.keras.applications.inception_v3",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.applications.inception_v3",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess_input",
+        "importPath": "tensorflow.keras.applications.inception_v3",
+        "description": "tensorflow.keras.applications.inception_v3",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.applications.inception_v3",
+        "documentation": {}
+    },
+    {
+        "label": "image",
+        "importPath": "tensorflow.keras.preprocessing",
+        "description": "tensorflow.keras.preprocessing",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "layers",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "Input",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "importPath": "tensorflow.keras.models",
+        "description": "tensorflow.keras.models",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.models",
+        "documentation": {}
+    },
+    {
+        "label": "tensorflow",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tensorflow",
+        "description": "tensorflow",
+        "detail": "tensorflow",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "training_pipeline",
+        "importPath": "image_caption_generator_system.constants",
+        "description": "image_caption_generator_system.constants",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.constants",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestion",
+        "importPath": "image_caption_generator_system.components.data_ingestion",
+        "description": "image_caption_generator_system.components.data_ingestion",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.components.data_ingestion",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "importPath": "image_caption_generator_system.logging.logger",
+        "description": "image_caption_generator_system.logging.logger",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.logging.logger",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformation",
+        "importPath": "image_caption_generator_system.components.data_transformation",
+        "description": "image_caption_generator_system.components.data_transformation",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainer",
+        "importPath": "image_caption_generator_system.components.model_trainer",
+        "description": "image_caption_generator_system.components.model_trainer",
+        "isExtraImport": true,
+        "detail": "image_caption_generator_system.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "find_packages",
+        "importPath": "setuptools",
+        "description": "setuptools",
+        "isExtraImport": true,
+        "detail": "setuptools",
+        "documentation": {}
+    },
+    {
+        "label": "setup",
+        "importPath": "setuptools",
+        "description": "setuptools",
+        "isExtraImport": true,
+        "detail": "setuptools",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestion",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.components.data_ingestion",
+        "description": "image_caption_generator_system.components.data_ingestion",
+        "peekOfCode": "class DataIngestion:\n    def __init__(self, dataingestionconfig:DataIngestionConfig):\n        self.dataingestionconfig = dataingestionconfig\n    def initiate_data_ingestion(self):\n        try:\n            with open(self.dataingestionconfig.trainingpipelineconfig.data_dir, \"r\") as file:\n                data = json.load(file)\n            return data\n        except Exception as e:\n            ImageCaptionGeneratorException(e,sys)",
+        "detail": "image_caption_generator_system.components.data_ingestion",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformation",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.components.data_transformation",
+        "description": "image_caption_generator_system.components.data_transformation",
+        "peekOfCode": "class DataTransformation:\n    def __init__(self, data_transformation_config:DataTransformationConfig):\n        self.data_transformation_config = data_transformation_config\n    def clean_caption(self,s: str) -> str:\n        s = s.lower().strip()\n        s = re.sub(r\"[^a-z0-9' ]+\", \" \", s)\n        s = re.sub(r\"\\s+\", \" \", s)\n        return f\"{self.data_transformation_config.trainingpipelineconfig.start} {s} {self.data_transformation_config.trainingpipelineconfig.start}\"\n    def caption_column_maker(self, df):\n        df['clean_caption'] = df['caption'].apply(self.clean_caption)",
+        "detail": "image_caption_generator_system.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainer",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.components.model_trainer",
+        "description": "image_caption_generator_system.components.model_trainer",
+        "peekOfCode": "class ModelTrainer:\n    def __init__(self, model_trainer_config:ModelTrainerConfig):\n        self.model_trainer_config = model_trainer_config\n    def build_encoder(self):\n        try:\n            base_model = InceptionV3(weights='imagenet', include_top=False)\n            base_model.trainable = False  \n            output = base_model.output  \n            encoder_model = tf.keras.Model(inputs=base_model.input, outputs=output)\n            return encoder_model",
+        "detail": "image_caption_generator_system.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "BahdanauAttention",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.components.model_trainer",
+        "description": "image_caption_generator_system.components.model_trainer",
+        "peekOfCode": "class BahdanauAttention(layers.Layer):\n    def __init__(self, units, dropout=0.2):\n        super().__init__()\n        self.W1 = layers.Dense(units)\n        self.W2 = layers.Dense(units)\n        self.V  = layers.Dense(1)\n        self.dropout = layers.Dropout(dropout)\n    def call(self, features, hidden):\n        try:\n            hidden_time = tf.expand_dims(hidden, 1)",
+        "detail": "image_caption_generator_system.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "AttentiveDecoder",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.components.model_trainer",
+        "description": "image_caption_generator_system.components.model_trainer",
+        "peekOfCode": "class AttentiveDecoder(layers.Layer):\n    \"\"\"\n    Inputs:\n      features_hwC: (B, H, W, C)\n      input_ids:    (B, T_in)\n    Output:\n      logits:       (B, T_in, V)\n    \"\"\"\n    def __init__(self, vocab_size, embed_dim, units, feat_channels,trainingpipeline_config, dropout_rate=0.3):\n        super().__init__()",
+        "detail": "image_caption_generator_system.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestionArtifact",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.artifacts",
+        "description": "image_caption_generator_system.entity.artifacts",
+        "peekOfCode": "class DataIngestionArtifact:\n    data:dict\n@dataclass\nclass DataTransformationArtifact:\n    df:pd.DataFrame\n    max_len:int",
+        "detail": "image_caption_generator_system.entity.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationArtifact",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.artifacts",
+        "description": "image_caption_generator_system.entity.artifacts",
+        "peekOfCode": "class DataTransformationArtifact:\n    df:pd.DataFrame\n    max_len:int",
+        "detail": "image_caption_generator_system.entity.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "TrainingPipelineConfig",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "peekOfCode": "class TrainingPipelineConfig:\n    def __init__(self,timestamp=datetime.now()):\n        timestamp=timestamp.strftime(\"%m_%d_%Y_%H_%M_%S\")\n        self.pipeline_name=training_pipeline.PIPELINE_NAME\n        self.artifact_name=training_pipeline.ARTIFACT_DIR\n        self.data_dir=training_pipeline.DATA_DIR\n        self.start=training_pipeline.START_TOKEN\n        self.end=training_pipeline.END_TOKEN\n        self.oov=training_pipeline.OOV_TOKEN\n        self.vocab_size=training_pipeline.VOCAB_SIZE",
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestionConfig",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "peekOfCode": "class DataIngestionConfig:\n    def __init__(self, trainingpipelineconfig:TrainingPipelineConfig):\n        self.trainingpipelineconfig = trainingpipelineconfig\nclass DataTransformationConfig:\n    def __init__(self, data_ingestion_artifact:DataIngestionArtifact,trainingpipelineconfig:TrainingPipelineConfig):\n        self.data_ingestion_artifact = data_ingestion_artifact\n        self.trainingpipelineconfig = trainingpipelineconfig\nclass ModelTrainerConfig:\n    def __init__(self, data_transformation_artifact:DataTransformationArtifact, trainingpipelineconfig:TrainingPipelineConfig):\n        self.data_transformation_artifact = data_transformation_artifact",
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationConfig",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "peekOfCode": "class DataTransformationConfig:\n    def __init__(self, data_ingestion_artifact:DataIngestionArtifact,trainingpipelineconfig:TrainingPipelineConfig):\n        self.data_ingestion_artifact = data_ingestion_artifact\n        self.trainingpipelineconfig = trainingpipelineconfig\nclass ModelTrainerConfig:\n    def __init__(self, data_transformation_artifact:DataTransformationArtifact, trainingpipelineconfig:TrainingPipelineConfig):\n        self.data_transformation_artifact = data_transformation_artifact\n        self.trainingpipelineconfig = trainingpipelineconfig",
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainerConfig",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.entity.config_entity",
+        "description": "image_caption_generator_system.entity.config_entity",
+        "peekOfCode": "class ModelTrainerConfig:\n    def __init__(self, data_transformation_artifact:DataTransformationArtifact, trainingpipelineconfig:TrainingPipelineConfig):\n        self.data_transformation_artifact = data_transformation_artifact\n        self.trainingpipelineconfig = trainingpipelineconfig",
+        "detail": "image_caption_generator_system.entity.config_entity",
+        "documentation": {}
+    },
+    {
+        "label": "ImageCaptionGeneratorException",
+        "kind": 6,
+        "importPath": "image_caption_generator_system.exception.exception",
+        "description": "image_caption_generator_system.exception.exception",
+        "peekOfCode": "class ImageCaptionGeneratorException(Exception):\n    def __init__(self,error_message,error_details:sys):\n        self.error_message = error_message\n        _,_,exc_tb = error_details.exc_info()\n        self.lineno=exc_tb.tb_lineno\n        self.file_name=exc_tb.tb_frame.f_code.co_filename \n    def __str__(self):\n        return \"Error occured in python script name [{0}] line number [{1}] error message [{2}]\".format(\n        self.file_name, self.lineno, str(self.error_message))",
+        "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "get_requirements",
+        "kind": 2,
+        "importPath": "setup",
+        "description": "setup",
+        "peekOfCode": "def get_requirements()->List[str]:\n    requirement_lst:List[str]=[]\n    try:\n        with open('requirements.txt','r') as file:\n            #read lines from the file\n            lines=file.readlines()\n            #process each line\n            for line in lines:\n                requirement=line.strip()  #removes empty spaces if any\n                #ignore emptylines and -e .",
+        "detail": "setup",
+        "documentation": {}
+    }
+]
