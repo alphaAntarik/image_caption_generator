@@ -26,5 +26,10 @@ streamlit
 pillow
 matplotlib
 
+
+
+
+gunicorn # For production deployment
+
 # Editable/Local Package
 -e .

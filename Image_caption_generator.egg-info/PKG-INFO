@@ -23,6 +23,7 @@ Requires-Dist: requests
 Requires-Dist: streamlit
 Requires-Dist: pillow
 Requires-Dist: matplotlib
+Requires-Dist: gunicorn
 Dynamic: author
 Dynamic: requires-dist
 Dynamic: requires-python

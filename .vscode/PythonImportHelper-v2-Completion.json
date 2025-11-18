@@ -181,6 +181,22 @@
         "documentation": {}
     },
     {
+        "label": "tokenizer_from_json",
+        "importPath": "tensorflow.keras.preprocessing.text",
+        "description": "tensorflow.keras.preprocessing.text",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.text",
+        "documentation": {}
+    },
+    {
+        "label": "tokenizer_from_json",
+        "importPath": "tensorflow.keras.preprocessing.text",
+        "description": "tensorflow.keras.preprocessing.text",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.text",
+        "documentation": {}
+    },
+    {
         "label": "pad_sequences",
         "importPath": "tensorflow.keras.preprocessing.sequence",
         "description": "tensorflow.keras.preprocessing.sequence",
@@ -230,6 +246,38 @@
         "documentation": {}
     },
     {
+        "label": "preprocess_input",
+        "importPath": "tensorflow.keras.applications.inception_v3",
+        "description": "tensorflow.keras.applications.inception_v3",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.applications.inception_v3",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess_input",
+        "importPath": "tensorflow.keras.applications.inception_v3",
+        "description": "tensorflow.keras.applications.inception_v3",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.applications.inception_v3",
+        "documentation": {}
+    },
+    {
+        "label": "image",
+        "importPath": "tensorflow.keras.preprocessing",
+        "description": "tensorflow.keras.preprocessing",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "image",
+        "importPath": "tensorflow.keras.preprocessing",
+        "description": "tensorflow.keras.preprocessing",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing",
+        "documentation": {}
+    },
+    {
         "label": "image",
         "importPath": "tensorflow.keras.preprocessing",
         "description": "tensorflow.keras.preprocessing",
@@ -259,6 +307,46 @@
         "description": "tensorflow.keras",
         "isExtraImport": true,
         "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "layers",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "Input",
+        "importPath": "tensorflow.keras",
+        "description": "tensorflow.keras",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "importPath": "tensorflow.keras.models",
+        "description": "tensorflow.keras.models",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.models",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "importPath": "tensorflow.keras.models",
+        "description": "tensorflow.keras.models",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.models",
         "documentation": {}
     },
     {
@@ -320,6 +408,113 @@
         "documentation": {}
     },
     {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "streamlit",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "streamlit",
+        "description": "streamlit",
+        "detail": "streamlit",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
         "label": "DataIngestion",
         "importPath": "image_caption_generator_system.components.data_ingestion",
         "description": "image_caption_generator_system.components.data_ingestion",
@@ -365,14 +560,6 @@
         "description": "setuptools",
         "isExtraImport": true,
         "detail": "setuptools",
-        "documentation": {}
-    },
-    {
-        "label": "List",
-        "importPath": "typing",
-        "description": "typing",
-        "isExtraImport": true,
-        "detail": "typing",
         "documentation": {}
     },
     {
@@ -481,6 +668,186 @@
         "description": "image_caption_generator_system.exception.exception",
         "peekOfCode": "class ImageCaptionGeneratorException(Exception):\n    def __init__(self,error_message,error_details:sys):\n        self.error_message = error_message\n        _,_,exc_tb = error_details.exc_info()\n        self.lineno=exc_tb.tb_lineno\n        self.file_name=exc_tb.tb_frame.f_code.co_filename \n    def __str__(self):\n        return \"Error occured in python script name [{0}] line number [{1}] error message [{2}]\".format(\n        self.file_name, self.lineno, str(self.error_message))",
         "detail": "image_caption_generator_system.exception.exception",
+        "documentation": {}
+    },
+    {
+        "label": "CaptionModel",
+        "kind": 6,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "class CaptionModel:\n    def __init__(self, encoder_path: str, decoder_path: str, tokenizer_path: str):\n        # We call assert_paths() here to check if the files exist\n        # This will now check the relative paths defined above\n        assert_paths() \n        self.encoder = None\n        self.decoder_model = None\n        self.tok = None\n        self.MAX_LEN = None\n        self.load(encoder_path, decoder_path, tokenizer_path)",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "assert_paths",
+        "kind": 2,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "def assert_paths():\n    for p in (ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH):\n        # We no longer need os.path.expanduser since the paths are relative\n        if not os.path.exists(p):\n            raise FileNotFoundError(f\"Required file not found: {p}. Ensure it's in the correct relative path.\")\nclass CaptionModel:\n    def __init__(self, encoder_path: str, decoder_path: str, tokenizer_path: str):\n        # We call assert_paths() here to check if the files exist\n        # This will now check the relative paths defined above\n        assert_paths() ",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "get_model",
+        "kind": 2,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "def get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/health\", methods=[\"GET\"])\ndef health():\n    return jsonify({\"status\": \"ok\"})\n@app.route(\"/generate\", methods=[\"POST\"])",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "health",
+        "kind": 2,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "def health():\n    return jsonify({\"status\": \"ok\"})\n@app.route(\"/generate\", methods=[\"POST\"])\ndef generate():\n    if \"image\" not in request.files:\n        return jsonify({\"error\": \"No `image` file in request\"}), 400\n    f = request.files[\"image\"]\n    img_bytes = f.read()\n    try:\n        model = get_model() # Load the model if not already loaded",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "generate",
+        "kind": 2,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "def generate():\n    if \"image\" not in request.files:\n        return jsonify({\"error\": \"No `image` file in request\"}), 400\n    f = request.files[\"image\"]\n    img_bytes = f.read()\n    try:\n        model = get_model() # Load the model if not already loaded\n        caption = model.generate_caption(img_bytes=img_bytes)\n    except Exception as e:\n        # Catch any exceptions during model loading or caption generation",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "ENCODER_PATH",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "ENCODER_PATH = \"artifacts/checkpoints/encoder_best.keras\"\nDECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "DECODER_PATH",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "DECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "TOKENIZER_PATH",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "TOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "HOST",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "PORT",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():\n    for p in (ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH):",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "DEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():\n    for p in (ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH):\n        # We no longer need os.path.expanduser since the paths are relative",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "app = Flask(__name__)\n_model: Optional[CaptionModel] = None\ndef get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/health\", methods=[\"GET\"])\ndef health():",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "HOST",
+        "kind": 5,
+        "importPath": "frontend",
+        "description": "frontend",
+        "peekOfCode": "HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")",
+        "detail": "frontend",
+        "documentation": {}
+    },
+    {
+        "label": "PORT",
+        "kind": 5,
+        "importPath": "frontend",
+        "description": "frontend",
+        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")\nuploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)",
+        "detail": "frontend",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "frontend",
+        "description": "frontend",
+        "peekOfCode": "DEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")\nuploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)\nif uploaded is not None:",
+        "detail": "frontend",
+        "documentation": {}
+    },
+    {
+        "label": "BACKEND_URL",
+        "kind": 5,
+        "importPath": "frontend",
+        "description": "frontend",
+        "peekOfCode": "BACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")\nuploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)\nif uploaded is not None:\n    st.image(uploaded, use_container_width=True, caption=\"Uploaded image\")\n    st.write(\"Sending image to backend...\")\n    files = {\"image\": (uploaded.name, uploaded.getvalue(), uploaded.type)}\n    try:",
+        "detail": "frontend",
+        "documentation": {}
+    },
+    {
+        "label": "uploaded",
+        "kind": 5,
+        "importPath": "frontend",
+        "description": "frontend",
+        "peekOfCode": "uploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)\nif uploaded is not None:\n    st.image(uploaded, use_container_width=True, caption=\"Uploaded image\")\n    st.write(\"Sending image to backend...\")\n    files = {\"image\": (uploaded.name, uploaded.getvalue(), uploaded.type)}\n    try:\n        res = requests.post(BACKEND_URL, files=files, timeout=60)\n    except Exception as e:\n        st.error(f\"Failed to connect to backend: {e}\")\n        st.stop()",
+        "detail": "frontend",
+        "documentation": {}
+    },
+    {
+        "label": "BahdanauAttention",
+        "kind": 6,
+        "importPath": "model_utils",
+        "description": "model_utils",
+        "peekOfCode": "class BahdanauAttention(layers.Layer):\n    def __init__(self, units, dropout=0.2):\n        super().__init__()\n        self.W1 = layers.Dense(units)\n        self.W2 = layers.Dense(units)\n        self.V  = layers.Dense(1)\n        self.dropout = layers.Dropout(dropout)\n    def call(self, features, hidden):\n        hidden_time = tf.expand_dims(hidden, 1)\n        score = tf.nn.tanh(self.W1(features) + self.W2(hidden_time))",
+        "detail": "model_utils",
+        "documentation": {}
+    },
+    {
+        "label": "AttentiveDecoder",
+        "kind": 6,
+        "importPath": "model_utils",
+        "description": "model_utils",
+        "peekOfCode": "class AttentiveDecoder(layers.Layer):\n    \"\"\"\n    Inputs:\n      features_hwC: (B, H, W, C)\n      input_ids:    (B, T_in)\n    Output:\n      logits:       (B, T_in, V)\n    \"\"\"\n    def __init__(self, vocab_size, embed_dim, units, feat_channels, dropout_rate=0.3):\n        super().__init__()",
+        "detail": "model_utils",
+        "documentation": {}
+    },
+    {
+        "label": "build_caption_decoder",
+        "kind": 2,
+        "importPath": "model_utils",
+        "description": "model_utils",
+        "peekOfCode": "def build_caption_decoder(vocab_size, embed_dim, units, feat_shape=(H, W, C), max_len=34):\n    features_in = Input(shape=feat_shape, dtype=tf.float32, name=\"features\")\n    input_ids   = Input(shape=(max_len - 1,), dtype=tf.int32, name=\"input_ids\")\n    decoder = AttentiveDecoder(vocab_size, embed_dim, units, feat_channels=feat_shape[-1])\n    logits  = decoder(features_in, input_ids, training=True)\n    return Model([features_in, input_ids], logits, name=\"attn_decoder\")",
+        "detail": "model_utils",
         "documentation": {}
     },
     {
