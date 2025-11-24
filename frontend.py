@@ -12,8 +12,9 @@ from tensorflow.keras.preprocessing.text import tokenizer_from_json
 
 
 
-HOST = "127.0.0.1"
-PORT = int(os.environ.get("PORT", 7860))
+HOST = "31.97.203.43"
+# HOST = "127.0.0.1"
+PORT = int(os.environ.get("PORT", 5005))
 DEBUG = bool(os.environ.get("DEBUG", False))
 
 

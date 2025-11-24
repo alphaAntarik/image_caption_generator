@@ -693,7 +693,16 @@
         "kind": 2,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "def get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/health\", methods=[\"GET\"])\ndef health():\n    return jsonify({\"status\": \"ok\"})\n@app.route(\"/generate\", methods=[\"POST\"])",
+        "peekOfCode": "def get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/\", methods=[\"GET\"])\ndef home():\n    return jsonify({\"message\": \"Image Caption Generator API is runnning\"})\n@app.route(\"/health\", methods=[\"GET\"])",
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "kind": 2,
+        "importPath": "backend",
+        "description": "backend",
+        "peekOfCode": "def home():\n    return jsonify({\"message\": \"Image Caption Generator API is runnning\"})\n@app.route(\"/health\", methods=[\"GET\"])\ndef health():\n    return jsonify({\"status\": \"ok\"})\n@app.route(\"/generate\", methods=[\"POST\"])\ndef generate():\n    if \"image\" not in request.files:\n        return jsonify({\"error\": \"No `image` file in request\"}), 400\n    f = request.files[\"image\"]",
         "detail": "backend",
         "documentation": {}
     },
@@ -720,7 +729,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "ENCODER_PATH = \"artifacts/checkpoints/encoder_best.keras\"\nDECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}",
+        "peekOfCode": "ENCODER_PATH = \"artifacts/checkpoints/encoder_best.keras\"\nDECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 5004))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}",
         "detail": "backend",
         "documentation": {}
     },
@@ -729,7 +738,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "DECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:",
+        "peekOfCode": "DECODER_PATH = \"artifacts/checkpoints/decoder_best.keras\"\nTOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 5004))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:",
         "detail": "backend",
         "documentation": {}
     },
@@ -738,7 +747,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "TOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}",
+        "peekOfCode": "TOKENIZER_PATH = \"artifacts/tokenizer.json\"\nHOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 5004))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}",
         "detail": "backend",
         "documentation": {}
     },
@@ -747,7 +756,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():",
+        "peekOfCode": "HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 5004))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():",
         "detail": "backend",
         "documentation": {}
     },
@@ -756,7 +765,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():\n    for p in (ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH):",
+        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 5004))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\n# Try to import custom layers if user provided them in model_utils.py\ntry:\n    from model_utils import AttentiveDecoder, BahdanauAttention  # type: ignore\n    CUSTOM_OBJECTS = {\"AttentiveDecoder\": AttentiveDecoder, \"BahdanauAttention\": BahdanauAttention}\nexcept Exception:\n    CUSTOM_OBJECTS = {}\ndef assert_paths():\n    for p in (ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH):",
         "detail": "backend",
         "documentation": {}
     },
@@ -774,7 +783,7 @@
         "kind": 5,
         "importPath": "backend",
         "description": "backend",
-        "peekOfCode": "app = Flask(__name__)\n_model: Optional[CaptionModel] = None\ndef get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/health\", methods=[\"GET\"])\ndef health():",
+        "peekOfCode": "app = Flask(__name__)\n_model: Optional[CaptionModel] = None\ndef get_model():\n    global _model\n    # This ensures the model is loaded only once when the server starts\n    if _model is None:\n        _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)\n    return _model\n@app.route(\"/\", methods=[\"GET\"])\ndef home():",
         "detail": "backend",
         "documentation": {}
     },
@@ -783,7 +792,7 @@
         "kind": 5,
         "importPath": "frontend",
         "description": "frontend",
-        "peekOfCode": "HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")",
+        "peekOfCode": "HOST = \"31.97.203.43\"\n# HOST = \"127.0.0.1\"\nPORT = int(os.environ.get(\"PORT\", 5005))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")",
         "detail": "frontend",
         "documentation": {}
     },
@@ -792,7 +801,7 @@
         "kind": 5,
         "importPath": "frontend",
         "description": "frontend",
-        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 7860))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")\nuploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)",
+        "peekOfCode": "PORT = int(os.environ.get(\"PORT\", 5005))\nDEBUG = bool(os.environ.get(\"DEBUG\", False))\nimport requests\nimport streamlit as st\nfrom PIL import Image\nBACKEND_URL = f\"http://{HOST}:{PORT}/generate\"\nst.set_page_config(page_title=\"Image Captioning\", layout=\"centered\")\nst.title(\"🖼️ Image Captioning\")\nst.markdown(\"Upload an image and the backend will return a generated caption.\")\nuploaded = st.file_uploader(\"Choose an image\", type=[\"jpg\", \"jpeg\", \"png\"], accept_multiple_files=False)",
         "detail": "frontend",
         "documentation": {}
     },

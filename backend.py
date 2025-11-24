@@ -16,7 +16,7 @@ DECODER_PATH = "artifacts/checkpoints/decoder_best.keras"
 TOKENIZER_PATH = "artifacts/tokenizer.json"
 
 HOST = "127.0.0.1"
-PORT = int(os.environ.get("PORT", 7860))
+PORT = int(os.environ.get("PORT", 5004))
 DEBUG = bool(os.environ.get("DEBUG", False))
 
 # Try to import custom layers if user provided them in model_utils.py
@@ -133,6 +133,9 @@ def get_model():
         _model = CaptionModel(ENCODER_PATH, DECODER_PATH, TOKENIZER_PATH)
     return _model
 
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({"message": "Image Caption Generator API is runnning"})
 
 @app.route("/health", methods=["GET"])
 def health():

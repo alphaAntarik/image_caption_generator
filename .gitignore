@@ -1,9 +1,9 @@
-artifacts/
-artifacts/**/*
-*.keras
-*.h5
-*.npy
-*.npz
+# artifacts/
+# artifacts/**/*
+# *.keras
+# *.h5
+# *.npy
+# *.npz
 image_caption_env/
 .env
 logs/
